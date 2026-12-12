@@ -1,0 +1,23 @@
+# Environment and configuration
+.env
+.env.*
+config_email.php
+segreti.php
+configGemini.php
+
+# Database backups and dumps
+*.sql
+*.sql.gz
+*.bak
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
